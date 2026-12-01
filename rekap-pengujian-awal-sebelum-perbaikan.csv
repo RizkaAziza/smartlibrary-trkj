@@ -1,0 +1,6 @@
+﻿"Pengujian","Jumlah","Hasil","Keterangan"
+"Response Time Login","5","585.05 ms","Loopback 127.0.0.1"
+"Estimasi Throughput Login","5","0.0548 Mbps","Ukuran respons dibagi waktu permintaan"
+"Ping Router","10","0% loss; RTT rata-rata 32 ms","Gateway 192.168.1.1"
+"Ping Router","20","0% loss; RTT rata-rata 15 ms","Gateway 192.168.1.1"
+"Delay Notifikasi";10;"0 detik tercatat";"created_at dan sent_at sama hingga detik; presisi timestamp 0; delay aktual belum dapat dipastikan"

@@ -1,0 +1,9 @@
+﻿Status Persiapan JMeter
+Versi JMeter,5.6.3
+File Skenario,smartlibrary-login-1-user.jmx
+Target,http://127.0.0.1:8000/login
+Jumlah Pengguna,1
+Iterasi,1
+Validasi XML,Berhasil
+Eksekusi JMeter,Belum dilakukan
+Alasan,Memori tersedia hanya 0.43 GB dari 3.83 GB
